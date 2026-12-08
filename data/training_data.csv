@@ -1,0 +1,61 @@
+﻿description,category
+My account is locked,Account Lockout
+Account locked after incorrect password attempts,Account Lockout
+Too many failed login attempts,Account Lockout
+My account has been temporarily locked,Account Lockout
+Cannot login because account is locked,Account Lockout
+Please help unlock my account,Account Lockout
+System locked me out after failed attempts,Account Lockout
+Windows account is locked,Account Lockout
+Account lockout prevents Outlook access,Account Lockout
+I exceeded the maximum login attempts,Account Lockout
+I forgot my password,Password Reset
+Please help reset my password,Password Reset
+My password has expired,Password Reset
+I need to change my password,Password Reset
+Cannot remember my current password,Password Reset
+Password recovery is not working,Password Reset
+Need a new password for Outlook,Password Reset
+My temporary password has expired,Password Reset
+Unable to reset my password,Password Reset
+Password change request,Password Reset
+Authenticator app is not working,MFA Issue
+Not receiving verification code,MFA Issue
+MFA authentication failed,MFA Issue
+Two factor authentication is not working,MFA Issue
+Cannot approve authentication notification,MFA Issue
+Verification code is invalid,MFA Issue
+My authentication device is unavailable,MFA Issue
+Microsoft Authenticator is not responding,MFA Issue
+Unable to complete MFA verification,MFA Issue
+Authentication notification is not appearing,MFA Issue
+Cannot sign in to Outlook,Login Issue
+Teams login page keeps loading,Login Issue
+Unable to access Microsoft Teams,Login Issue
+Outlook sign in screen is frozen,Login Issue
+Application keeps asking me to sign in,Login Issue
+Login page displays an error,Login Issue
+Microsoft Teams sign in failed,Login Issue
+Outlook login screen keeps refreshing,Login Issue
+Unable to sign in after application update,Login Issue
+Teams returns me to the login screen,Login Issue
+Someone tried to access my account,Security Incident
+Received suspicious login notification,Security Incident
+My account may have been compromised,Security Incident
+Unknown device accessed my account,Security Incident
+Received a phishing email,Security Incident
+Someone is using my account without permission,Security Incident
+Suspicious activity detected on my account,Security Incident
+Unexpected authentication requests appeared,Security Incident
+My login credentials may have been stolen,Security Incident
+Unauthorized sign in from unknown location,Security Incident
+My employee account is disabled,Account Access
+I need permission to access Outlook,Account Access
+Request access to Microsoft Teams,Account Access
+My account has been deactivated,Account Access
+Access permission has been removed,Account Access
+Employee account needs activation,Account Access
+I do not have the required access permission,Account Access
+My account is inactive,Account Access
+Request to restore account access,Account Access
+Application access has been revoked,Account Access

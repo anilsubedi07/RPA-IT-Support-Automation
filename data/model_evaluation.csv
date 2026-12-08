@@ -1,0 +1,19 @@
+description,actual_category,predicted_category,correct_prediction
+My account has been deactivated,Account Access,Account Lockout,False
+Verification code is invalid,MFA Issue,MFA Issue,True
+System locked me out after failed attempts,Account Lockout,Account Lockout,True
+Cannot approve authentication notification,MFA Issue,MFA Issue,True
+Too many failed login attempts,Account Lockout,Login Issue,False
+I do not have the required access permission,Account Access,Security Incident,False
+I exceeded the maximum login attempts,Account Lockout,Login Issue,False
+My password has expired,Password Reset,Password Reset,True
+Teams login page keeps loading,Login Issue,Login Issue,True
+Authentication notification is not appearing,MFA Issue,MFA Issue,True
+Outlook login screen keeps refreshing,Login Issue,Login Issue,True
+Received a phishing email,Security Incident,Security Incident,True
+Access permission has been removed,Account Access,Account Access,True
+Someone tried to access my account,Security Incident,Account Access,False
+Password change request,Password Reset,Password Reset,True
+Suspicious activity detected on my account,Security Incident,Security Incident,True
+Application keeps asking me to sign in,Login Issue,Login Issue,True
+I need to change my password,Password Reset,Password Reset,True

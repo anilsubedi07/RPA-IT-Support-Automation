@@ -1,0 +1,16 @@
+﻿ticket_id,employee_id,application,description,category,priority,status
+TKT001,EMP1001,Outlook,Cannot login after multiple incorrect password attempts,Account Lockout,Medium,Open
+TKT002,EMP1002,Teams,Unable to sign in to Teams,Login Issue,Medium,Resolved
+TKT003,EMP1003,Outlook,Forgot my account password,Password Reset,Medium,Resolved
+TKT004,EMP1004,Teams,Authenticator notification not received,MFA Issue,Medium,Open
+TKT005,EMP1005,Outlook,Account locked after failed login attempts,Account Lockout,Medium,Open
+TKT006,EMP1006,Outlook,Received suspicious login notification,Security Incident,High,Open
+TKT007,EMP1007,Teams,Password expired and cannot sign in,Password Reset,Medium,Resolved
+TKT008,EMP1008,Outlook,Unable to access disabled account,Account Access,High,Pending Review
+TKT009,EMP1009,Teams,MFA verification code not working,MFA Issue,Medium,Resolved
+TKT010,EMP1010,Outlook,Account locked and unable to sign in,Account Lockout,Medium,Open
+TKT011,EMP1011,Teams,Login screen keeps returning,Login Issue,Medium,Open
+TKT012,EMP1012,Outlook,Someone attempted to access my account,Security Incident,High,Pending Review
+TKT013,EMP1013,Outlook,Need help resetting my password,Password Reset,Medium,Resolved
+TKT014,EMP1014,Teams,Cannot complete two factor authentication,MFA Issue,Medium,Open
+TKT015,EMP1015,Outlook,Request access to disabled account,Account Access,High,Pending Review

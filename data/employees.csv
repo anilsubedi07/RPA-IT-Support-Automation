@@ -1,0 +1,16 @@
+﻿employee_id,employee_name,department,account_status
+EMP1001,James Smith,Finance,Locked
+EMP1002,Sarah Johnson,Human Resources,Active
+EMP1003,Michael Brown,IT,Active
+EMP1004,Emily Davis,Marketing,Active
+EMP1005,David Wilson,Operations,Locked
+EMP1006,Jessica Miller,Finance,Active
+EMP1007,Daniel Moore,Sales,Active
+EMP1008,Ashley Taylor,Operations,Disabled
+EMP1009,Matthew Anderson,IT,Active
+EMP1010,Olivia Thomas,Human Resources,Locked
+EMP1011,Andrew Jackson,Marketing,Active
+EMP1012,Sophia White,Sales,Active
+EMP1013,Christopher Harris,Finance,Active
+EMP1014,Emma Martin,Operations,Active
+EMP1015,Robert Thompson,IT,Disabled
